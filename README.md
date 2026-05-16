@@ -8,7 +8,7 @@ An open-source hardware and firmware implementation of a discrete-time, closed-l
 ## Hardware Demonstration
 *(Click the image below to view the hardware test, soft-start sequence, and dynamic PI regulation)*
 
-[![Closed-Loop Buck Converter Demo](https://img.youtube.com/CUKh-f7CeCo/maxresdefault.jpg)](https://www.youtube.com/watch?v=CUKh-f7CeCo)
+[![Closed-Loop Buck Converter Demo](https://img.youtube.com/vi/CUKh-f7CeCo/maxresdefault.jpg)](https://www.youtube.com/watch?v=CUKh-f7CeCo)
 
 ## Abstract & System Overview
 Traditional switch-mode power supplies often rely on dedicated analog ICs. This project replaces the analog controller with a digital embedded system. The ESP32 generates a 50 kHz PWM signal to drive a high-side N-channel MOSFET via a bootstrap gate driver circuit. To maintain a constant 5V output under varying loads, the system continuously samples the output voltage and adjusts the PWM duty cycle in real-time (100 Hz control loop) using custom-written PI control algorithms, avoiding the use of black-box PID libraries.
